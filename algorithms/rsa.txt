@@ -1,1 +1,2 @@
 RSA is een asymmetrisch encryptie-algoritme.
+RSA wordt vaak gebruikt voor veilige gegevensoverdracht.txt
